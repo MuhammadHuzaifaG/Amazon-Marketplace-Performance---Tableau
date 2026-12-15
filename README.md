@@ -10,8 +10,7 @@ The project explores 7,190 unique SKUs, 116.6K units sold, and ₹78.59M in gros
 
 ## Dashboard
 
-<img width="1103" height="565" alt="Amazon Marketplace Performance dashboard" src="https://github.com/user-attachments/assets/860e8199-6476-4258-8bb1-a12478b14846" />
-
+<img width="1103" height="565" alt="bhbh" src="https://github.com/user-attachments/assets/860e8199-6476-4258-8bb1-a12078b14846" />
 
 ## Project Objectives
 
@@ -256,28 +255,6 @@ Based on `amazon.csv`:
 - The dataset contains approximately 26.77M reported rating interactions.
 - The average actual price is approximately ₹5,445.
 - The average discounted price is approximately ₹3,125.
-
-## SQL Script Technical Notes
-
-The current SQL script is intended as a data-analysis draft and contains mixed SQL Server and MySQL syntax.
-
-Before running it as a complete script, the following areas should be standardized:
-
-- Use one database engine consistently.
-- Replace `LIMIT` with the engine-specific equivalent.
-- Standardize bulk-import syntax.
-- Review the table-key and index creation statements.
-- Replace misspelled column and alias names.
-- Remove extra or missing punctuation in queries.
-- Correct window-function syntax.
-- Validate discount and price calculations.
-- Clean currency symbols and thousands separators before numerical conversion.
-- Add type-safe decimal columns for monetary values.
-- Normalize categories using a consistent category table.
-- Add duplicate-key handling before assigning a primary key.
-- Validate that all product IDs are unique in the final cleaned table.
-
-These corrections should be applied before using the script as a production ETL or reporting pipeline.
 
 ## Dashboard Insights
 
