@@ -1,23 +1,17 @@
 # Amazon-Marketplace-Performance
 
 ## [Live Dashboard](https://public.tableau.com/app/profile/muhammadhuzaifa/viz/AmazonMarketplacePerformanceSALEVOTD/Dashboard1) | [Presentation](https://docs.google.com/presentation/d/e/2PACX-1vQeJNIvFvyPQPUL1753CMgh_oQ5PEcdM3DJ0KUDQt-h4dqtC8piOw7iXpOb0EL_gTrPf1Wh_3wKGo13/pub?start=true&loop=false&delayms=3000) | [SQL](https://github.com/MuhammadHuzaifaG/Amazon-Marketplace-Performance---Tableau/blob/main/AmazonProductAnalysis.sql)
-# Amazon Marketplace Performance Analysis
 
-## Project Overview
-
-This portfolio project analyzes Amazon marketplace sales and product-level marketplace data using SQL and Tableau.
+## Overview
 
 The Tableau dashboard focuses on sales transactions, quantity sold, courier status, fulfillment, geographic distribution, customer type, and product performance. The SQL script provides exploratory analysis and cleaning logic for an Amazon product catalog containing prices, discounts, ratings, review counts, categories, and product links.
 
 The project explores 7,190 unique SKUs, 116.6K units sold, and ₹78.59M in gross sales across the Tableau sales dataset.
 
-## Dashboard Preview
+## Dashboard
 
 <img width="1103" height="565" alt="Amazon Marketplace Performance dashboard" src="https://github.com/user-attachments/assets/860e8199-6476-4258-8bb1-a12478b14846" />
 
-**Live Dashboard:** [Tableau Public](https://public.tableau.com/app/profile/muhammadhuzaifa/viz/AmazonMarketplacePerformanceSALEVOTD/Dashboard1)
-
-**Presentation:** [Project Presentation](https://docs.google.com/presentation/d/e/2PACX-1vQeJNIvFvyPQPUL1753CMgh_oQ5PEDV0_n0n9o2l8e1OZ1ZgRPSMcmO2x9d4eTqPj5xQnS/view)
 
 ## Project Objectives
 
@@ -28,44 +22,8 @@ The project explores 7,190 unique SKUs, 116.6K units sold, and ₹78.59M in gros
 - Identify high-demand states and high-volume SKUs.
 - Analyze the relationship between product pricing, discounts, ratings, and review activity.
 - Create an interactive Tableau dashboard for operational decision-making.
-
-## Repository Contents
-
-| File | Description |
-|---|---|
-| `Amazon Marketplace Performance #SALE #VOTD.twbx` | Tableau packaged workbook containing the dashboard, worksheets, and embedded data extract |
-| `AmazonProductAnalysis.sql` | SQL script for table setup, cleaning, exploratory data analysis, and category or product analysis |
-| `amazon.csv` | Amazon product catalog used for product, category, pricing, discount, rating, and review analysis |
-| `README.md` | Project documentation |
-
-## Data Sources
-
-The project contains two different analytical datasets:
-
-### Tableau Sales Dataset
-
-The packaged Tableau workbook contains an Amazon sales report with fields including:
-
-- Order ID
-- Order date
-- Order status
-- Fulfillment method
-- Sales channel
-- Ship service level
-- Style
-- SKU
-- Product category
-- Product size
-- ASIN
-- Courier status
-- Quantity
-- Currency
-- Amount
-- Shipping city, state, country, and postal code
-- Promotion IDs
-- B2B indicator
-- Fulfilled-by method
-
+- 
+ 
 The dashboard uses this dataset to calculate transaction quantities and sales values.
 
 ### Amazon Product Dataset
@@ -101,7 +59,6 @@ The product dataset contains 1,351 unique product IDs and nine main category gro
 
 - What is the total revenue generated during the reporting period?
 - How many units were sold?
-- How many unique products contributed to sales?
 - How does weekly sales performance change over time?
 - Which weeks generate the highest revenue?
 - Which product categories produce the highest revenue?
@@ -110,7 +67,6 @@ The product dataset contains 1,351 unique product IDs and nine main category gro
 
 - Which SKUs have the highest quantity sold?
 - Which SKUs generate the highest sales value?
-- Which products should be prioritized for inventory or promotions?
 - Which categories represent the strongest commercial opportunity?
 - How are sales distributed across product sizes?
 
@@ -125,8 +81,6 @@ The product dataset contains 1,351 unique product IDs and nine main category gro
 
 - Which fulfillment method is used most frequently?
 - How many shipments were completed successfully?
-- How does courier status vary across orders?
-- Are fulfillment volumes aligned with marketplace demand?
 - Which courier states indicate shipping or delivery exceptions?
 
 ### Geographic Demand
@@ -138,7 +92,6 @@ The product dataset contains 1,351 unique product IDs and nine main category gro
 
 ### Pricing and Product Evaluation
 
-- What is the average actual price and discounted price?
 - How does discounting affect product positioning?
 - Which discount ranges contain the largest number of products?
 - Which categories offer the deepest average discounts?
@@ -173,9 +126,7 @@ The Tableau workbook includes the following worksheets:
 
 The dashboard is organized around:
 
-- Revenue KPIs
-- Quantity KPIs
-- Unique SKU KPIs
+- Revenue KPIs, Quantity KPIs & Unique SKU KPIs
 - Weekly trend lines
 - Sales-channel breakdown
 - State-level geographic analysis
@@ -351,36 +302,9 @@ These corrections should be applied before using the script as a production ETL 
 - Improve data pipelines so product, order, and review datasets use consistent product identifiers.
 - Monitor courier exceptions and shipment status as part of a recurring operations report.
 
-## Tools and Technologies
+## Tech Slack
 
 - Tableau Desktop
-- Tableau Public
 - SQL
-- Amazon marketplace data
-- Data cleaning
 - Exploratory data analysis
-- Data visualization
-- Sales and fulfillment analysis
-- Product segmentation
-- Geographic analysis
-- Tableau packaged workbooks
-- Git and GitHub
 
-## Data Caveat
-
-The Tableau dashboard and the repository product CSV do not appear to originate from an identical dataset.
-
-The Tableau workbook contains Amazon transaction data with order dates, quantities, shipping locations, fulfillment fields, courier status, sales channels, and revenue. The SQL script and `amazon.csv` contain product catalog and review data with prices, discounts, ratings, and review counts.
-
-The README and business analysis should therefore treat the transaction metrics and product metrics as separate analytical views unless a common product or SKU key is added during data integration.
-
-## Skills Demonstrated
-
-- Translating business questions into analytical views
-- Working with SQL for cleaning and exploratory analysis
-- Designing Tableau dashboards
-- Building KPIs and category rankings
-- Filtering and cross-visualization analysis
-- Combining commercial, logistics, and geographic perspectives
-- Communicating analytical findings for business stakeholders
-- Documenting portfolio projects for technical and non-technical audiences
