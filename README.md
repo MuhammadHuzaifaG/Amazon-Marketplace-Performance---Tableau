@@ -6,11 +6,11 @@
 
 The Tableau dashboard focuses on sales transactions, quantity sold, courier status, fulfillment, geographic distribution, customer type, and product performance. The SQL script provides exploratory analysis and cleaning logic for an Amazon product catalog containing prices, discounts, ratings, review counts, categories, and product links.
 
-The project explores 7,190 unique SKUs, 116.6K units sold, and ₹78.59M in gross sales across the Tableau sales dataset.
-
 ## Dashboard
 
 <img width="1103" height="565" alt="bhbh" src="https://github.com/user-attachments/assets/860e8199-6476-4258-8bb1-a12078b14846" />
+
+The project explores 7,190 unique SKUs, 116.6K units sold, and ₹78.59M in gross sales across the Tableau sales dataset.
 
 ## Project Objectives
 
@@ -21,7 +21,6 @@ The project explores 7,190 unique SKUs, 116.6K units sold, and ₹78.59M in gros
 - Identify high-demand states and high-volume SKUs.
 - Analyze the relationship between product pricing, discounts, ratings, and review activity.
 - Create an interactive Tableau dashboard for operational decision-making.
-- 
  
 The dashboard uses this dataset to calculate transaction quantities and sales values.
 
